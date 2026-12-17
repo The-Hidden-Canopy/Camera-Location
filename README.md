@@ -1,5 +1,23 @@
 # Camera-Location
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+Camera-Location is a local inventory tool for authorized infrastructure. It helps operators document cameras and related equipment while keeping observed information, verified identity, and authorization separate.
+
+### 简体中文
+
+Camera-Location 是一款用于已获授权基础设施的本地资产盘点工具。它帮助运维人员记录摄像头及相关设备，并区分观测信息、已核实的设备身份和授权状态。
+
+### 日本語
+
+Camera-Location は、管理権限のあるインフラ設備を対象にしたローカル台帳ツールです。カメラや関連機器の記録を支援し、観測した情報、確認済みの機器の識別情報、操作の許可を区別します。
+
+### Français
+
+Camera-Location est un outil d’inventaire local destiné aux infrastructures que l’opérateur est autorisé à gérer. Il aide à documenter les caméras et les équipements associés, en distinguant les observations, l’identité vérifiée et les autorisations.
+
 Camera-Location is The Hidden Canopy's local physical-infrastructure discovery
 and location utility. It helps identify network-visible cameras, NVRs, radios,
 switches, edge hosts, and legacy devices while preserving the difference
